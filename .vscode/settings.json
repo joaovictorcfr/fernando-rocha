@@ -1,0 +1,12 @@
+{
+  // Quebra de linha automática na coluna 80
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 80,
+  // Formatação automática ao salvar
+  "editor.formatOnSave": true,
+  // Configurações específicas para TypeScript/JavaScript (sem réguas extras)
+  "[typescript]": {},
+  "[typescriptreact]": {},
+  "[javascript]": {},
+  "[javascriptreact]": {}
+}

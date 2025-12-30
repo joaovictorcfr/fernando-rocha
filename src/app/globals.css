@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #020617; /* slate-950 */
+  --foreground: #e5e7eb; /* gray-200 */
+  --accent: #fbbf24; /* amber-400 */
+  --accent-soft: #1e293b; /* slate-800 */
 }
 
 @theme inline {
@@ -14,8 +16,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #020617;
+    --foreground: #e5e7eb;
   }
 }
 
@@ -24,3 +26,19 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.barber-chair-spin {
+  animation: barber-chair-spin 25s linear infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.barber-chair-spin:hover {
+  animation-duration: 12s;
+  transition: animation-duration 0.3s ease;
+}
+
